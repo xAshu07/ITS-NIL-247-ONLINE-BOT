@@ -22,10 +22,10 @@ setInterval(() => {
 // U CAN ONLY EDIT THIS SECTION!!
 function createBot () {
 const bot = mineflayer.createBot({
-  host: 'sgshowriyaff.aternos.me', 
+  host: 'N1SMP.aternos.me:', 
   version: false, // U can replace with 1.16.5 for example, remember to use ', = '1.16.5'
-  username: 'SG_SHOWRIYA', 
-  port: 28648, 
+  username: 'N1SMP BOT', 
+  port: 56994, 
   plugins: [AutoAuth],
   AutoAuth: 'bot112022'
 })
